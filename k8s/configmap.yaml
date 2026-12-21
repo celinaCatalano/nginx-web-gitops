@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-web-content
+  namespace: web-demo
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+    <head><title>Mi proyecto GitOps</title></head>
+    <body>
+      <h1>Hola desde Kubernetes!</h1>
+      <h2>Desplegado con Argo CD</h2>
+      <p>Mi primer proyecto GitOps en Windows 11.</p>
+    </body>
+    </html>
