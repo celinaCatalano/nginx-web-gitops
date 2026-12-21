@@ -11,7 +11,7 @@ spec:
     path: k8s
   destination:
     server: https://kubernetes.default.svc
-    namespace: nginx-web
+    namespace: web-demo
   syncPolicy:
     automated:
       prune: true
